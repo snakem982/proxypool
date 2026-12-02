@@ -19,15 +19,15 @@
 | 序号 | 月流量 | 带宽 | 配置 | 价格 | 推荐说明与选购 |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | **1** | 1000G | 1Gbps | 1核 / 768M / 10G SSD | **$10.18/年** | [👉 低价入门款](https://billing.dedirock.com/aff.php?aff=870&pid=90 "点击查看") *(小白试水首选)* |
-| **2** | 750G | 1Gbps | 1核 / 1G / 20G SSD | **$13.88/年** | [👉 20G 大硬盘款](https://billing.dedirock.com/aff.php?aff=870&pid=112 "点击查看") *(性价比之王)* |
-| **3** | 20T | 1Gbps | 1核 / 1G / 20G SSD | **$14.22/年** | [👉 ColoCrossing 限量版](https://cloud.colocrossing.com/aff.php?aff=821&pid=205 "点击查看") *(大流量首选)* |
-| **4** | 3000G | 1Gbps | 1核 / 1G / 20G SSD | **$15.98/年** | [👉 RackNerd 爆款](https://my.racknerd.com/aff.php?aff=8613&pid=968 "点击查看") *(老牌厂商，稳定)* |
+| **2** | 20T | 1Gbps | 1核 / 1G / 20G SSD | **$14.22/年** | [👉 ColoCrossing 限量版](https://cloud.colocrossing.com/aff.php?aff=821&pid=205 "点击查看") *(大流量首选)* |
+| **3** | 3000G | 1Gbps | 1核 / 1G / 20G SSD | **$15.98/年** | [👉 RackNerd 爆款](https://my.racknerd.com/aff.php?aff=8613&pid=968 "点击查看") *(老牌厂商，稳定)* |
 
 
 ### 🌐 优质 VPS 服务商直达
 
 | 品牌 | 主打优势 / 特色 | 直达链接 |
 | :--- | :--- | :---: |
+| **DediRock**| 活动多，促销多，选择多，有大硬盘鸡 | [前往查看 👉](https://billing.dedirock.com/aff.php?aff=870) |
 | **RackNerd** | 价格极低、后台优化好、机房选择多，国内适配优秀 | [前往查看 👉](https://my.racknerd.com/aff.php?aff=8613) |
 | **ColoCrossing**| 源头物理机房服务商、大带宽、流量充足保证 | [前往查看 👉](https://cloud.colocrossing.com/aff.php?aff=821) |
 
