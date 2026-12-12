@@ -5,70 +5,63 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 🇨🇦 加拿大 | CAN, server: mklds1.pmxu.net, port: 7227, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇨🇦 加拿大 | CAN 2, server: f01.fzvip1.com, port: 27300, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇩🇪 德国 | DEU, server: cobblestone.merlano.monster, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, servername: cobblestone.merlano.monster, client-fingerprint: chrome, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: glush.de5.v1}, udp: true}
-  - {name: 🇩🇪 德国 | DEU 2, server: 15.237.95.41, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true}
-  - {name: 🇩🇪 德国 | DEU 3, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: true, udp: true}
-  - {name: 🇩🇪 德国 | DEU 4, server: swe4.mlbaz.ir, port: 8880, type: vless, uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c, tls: false, encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4, network: http, http-opts: {method: GET, path: [/], headers: {Host: [ajax.googleapis.com]}}, udp: true}
+  - {name: 🇨🇦 加拿大 | CAN, server: f01.fzvip1.com, port: 27300, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇩🇪 德国 | DEU, server: 188.225.38.181, port: 443, type: hysteria2, password: 0xJ5rAQVkpnQxcwec26DWh, auth: 0xJ5rAQVkpnQxcwec26DWh, sni: www.godotengine.org, skip-cert-verify: true, udp: true}
+  - {name: 🇩🇪 德国 | DEU 2, server: 188.225.39.176, port: 443, type: hysteria2, password: 0xJ5rAQVkpnQxcwec26DWh, auth: 0xJ5rAQVkpnQxcwec26DWh, sni: www.godotengine.org, skip-cert-verify: true, udp: true}
+  - {name: 🇩🇪 德国 | DEU 3, server: 89.150.40.253, port: 443, type: vless, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, tls: true, reality-opts: {public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s, short-id: "54a479e84023e8c0" }, servername: c2a3fcg.de27.hopnode.icu, client-fingerprint: firefox, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 7b9452553f64}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 4, server: aisplay.ais.co.th, port: 80, type: vless, uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a, tls: false, network: ws, ws-opts: {path: /zaya, headers: {Host: d18hybc8il36ui.cloudfront.net}}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 5, server: mintleaf.moltex.click, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, alpn: [http/1.1], servername: mintleaf.moltex.click, client-fingerprint: firefox, network: ws, ws-opts: {path: /api/de4/stream, headers: {Host: mintleaf.moltex.click}}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 6, server: www.yearn.studio, port: 443, type: vless, uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26, tls: true, encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw, servername: www.yearn.studio, client-fingerprint: firefox, network: ws, ws-opts: {path: /up, headers: {Host: d3h.ircloud.space}, v2ray-http-upgrade: true}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 7, server: sienna.merlano.monster, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, servername: sienna.merlano.monster, client-fingerprint: chrome, network: ws, ws-opts: {path: /api/de4/stream, headers: {Host: sienna.merlano.monster}}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 8, server: cobblestone.merlano.monster, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, servername: cobblestone.merlano.monster, client-fingerprint: chrome, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: glush.de5.v1}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 9, server: spindle.filnex.baby, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, servername: elderglade.elvano.website, client-fingerprint: chrome, network: ws, ws-opts: {path: /api/de5/stream, headers: {Host: elderglade.elvano.website}}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 10, server: swe4.mlbaz.ir, port: 8880, type: vless, uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c, tls: false, encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4, network: http, http-opts: {method: GET, path: [/], headers: {Host: [ajax.googleapis.com]}}, udp: true}
   - {name: 🇪🇪 爱沙尼亚 | EST, server: 79.182.72.1, port: 443, type: vless, uuid: 63752397-93b6-4508-960e-d02af372e220, tls: true, packet-encoding: xudp, reality-opts: {public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI, short-id: "e8295d03424ff37a" }, servername: 4d4f0et.ee5.safetunn.shop, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇪🇪 爱沙尼亚 | EST 2, server: 196.242.10.27, port: 443, type: vless, uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb, tls: true, reality-opts: {public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM, short-id: "3c32e1d148f1b29c" }, servername: 8d3887t.nl25.h1clayd.shop, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇪🇪 爱沙尼亚 | EST 3, server: 89.150.40.253, port: 443, type: vless, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, tls: true, reality-opts: {public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s, short-id: "54a479e84023e8c0" }, servername: c2a3fcg.de27.hopnode.icu, client-fingerprint: firefox, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 7b9452553f64}, udp: true}
-  - {name: 🇭🇰 香港 | HKG, server: mklds1.pmxu.net, port: 56866, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇭🇰 香港 | HKG 2, server: hkbn2.piaomiaox.com, port: 12514, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇭🇰 香港 | HKG 3, server: 5641sdds.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
-  - {name: 🇭🇰 香港 | HKG 4, server: f01.fzvip1.com, port: 27100, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇭🇰 香港 | HKG 5, server: hcuvjkl.pmxu.net, port: 13716, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇭🇰 香港 | HKG 6, server: 47.242.116.137, port: 10612, type: ss, cipher: aes-256-gcm, password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=, udp: true}
-  - {name: 🇭🇰 香港 | HKG 7, server: 56481.df6h451rh.xin, port: 443, type: anytls, password: 2902c46c8493, sni: images.ctfassets.net, skip-cert-verify: true}
-  - {name: 🇭🇰 香港 | HKG 8, server: 43.159.7.40, port: 443, type: vless, uuid: d65700f9-cac0-4178-8464-0e151e8c10ff, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: 9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4, short-id: "8341" }, servername: media-hkg-relay.appcli.net, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇮🇷 伊朗 | IRN, server: cdn-usa.peregrine-sub.net, port: 25323, type: vless, uuid: 53a44f0c-a480-4042-802c-92e796ed77c9, tls: true, packet-encoding: xudp, flow: xtls-rprx-vision, reality-opts: {public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4, short-id: "9b4f3c3936a17085" }, servername: cdn-usa.peregrine-sub.net, client-fingerprint: ios, network: tcp, udp: true}
-  - {name: 🇮🇹 意大利 | ITA, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 2, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇫🇷 法国 | FRA, server: 222.167.237.236, port: 443, type: vless, uuid: ec1df061-d747-4624-9bc6-439ddc5fa945, tls: true, alpn: [h2], servername: tansy-crest.cdn.cachefleet.com, client-fingerprint: chrome, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 3fa1cdac1830d911}, udp: true}
+  - {name: 🇭🇰 香港 | HKG, server: 8.217.1.203, port: 8443, type: vless, uuid: 8b17beac-b143-447d-aa68-14cbb121a602, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38, short-id: "0bf55f64" }, servername: www.apple.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇭🇰 香港 | HKG 2, server: f01.fzvip1.com, port: 27110, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇭🇰 香港 | HKG 3, server: f01.fzvip1.com, port: 27100, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇭🇰 香港 | HKG 4, server: 56481.df6h451rh.xin, port: 443, type: anytls, password: 2902c46c8493, sni: images.ctfassets.net, skip-cert-verify: true}
+  - {name: 🇭🇰 香港 | HKG 5, server: 5641sdds.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
+  - {name: 🇮🇩 印尼 | IDN, server: f01.fzvip1.com, port: 27315, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇮🇹 意大利 | ITA, server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 2, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: 🇮🇹 意大利 | ITA 3, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 4, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 5, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 6, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 7, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇹 意大利 | ITA 8, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇯🇵 日本 | JPN, server: 82.22.26.11, port: 25680, type: vless, uuid: 55a3b855-ced0-4864-8a37-a2fe8e6f7aad, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g, short-id: "7ce8c8e1" }, servername: apple.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇯🇵 日本 | JPN 2, server: f01.fzvip1.com, port: 27160, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇰🇷 韩国 | KOR, server: f01.fzvip1.com, port: 27190, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇰🇷 韩国 | KOR 2, server: mklds1.pmxu.net, port: 11216, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇰🇷 韩国 | KOR 3, server: hcuvjkl.pmxu.net, port: 51017, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇲🇾 马来西亚 | MYS, server: mklds1.pmxu.net, port: 9137, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇲🇾 马来西亚 | MYS 2, server: hcuvjkl.pmxu.net, port: 9031, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 4, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 5, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 6, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 7, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 8, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 9, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇮🇹 意大利 | ITA 10, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇯🇵 日本 | JPN, server: f01.fzvip1.com, port: 27160, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇰🇷 韩国 | KOR, server: 52.78.147.236, port: 443, type: hysteria2, password: 7e68e32f-8015-4f37-9082-70e8b0b58043, auth: 7e68e32f-8015-4f37-9082-70e8b0b58043, fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69, sni: www.bing.com, skip-cert-verify: true}
+  - {name: 🇰🇷 韩国 | KOR 2, server: 52.78.147.236, port: 443, type: vless, uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE, short-id: "e04a526b0b09c765" }, servername: sharinghope119.or.kr, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇰🇷 韩国 | KOR 3, server: f01.fzvip1.com, port: 27190, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇲🇾 马来西亚 | MYS, server: f01.fzvip1.com, port: 27312, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
   - {name: 🇳🇬 尼日利亚 | NGA, server: 169.40.37.218, port: 25330, type: vless, uuid: 53a44f0c-a480-4042-802c-92e796ed77c9, tls: true, packet-encoding: xudp, flow: xtls-rprx-vision, reality-opts: {public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8, short-id: "d5ecb7f638c7d229" }, servername: 35752dr.es1.hopnode.icu, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD, server: foriran.captain-na.com, port: 49448, type: vless, uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c, tls: true, reality-opts: {public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY, short-id: "896ca4" }, servername: www.cloudflare.com, client-fingerprint: chrome, network: http, http-opts: {method: GET, path: [/], headers: {Host: [www.cloudflare.com]}}, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD 2, server: 196.240.6.121, port: 443, type: vless, uuid: 3b6238aa-cd74-4798-8166-c57795a80c12, tls: true, alpn: [h2], servername: 3b6238aa.ferrin.uk, client-fingerprint: firefox, network: xhttp, xhttp-opts: {path: /, mode: auto}, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD 3, server: 13.141.36.136, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw, short-id: "7b2b1a14a6e0630d" }, servername: fc82dfx.nl8.h1clayd.click, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /0616f2d729aa, host: fc82dfx.nl8.h1clayd.click, mode: auto}, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD 4, server: 196.240.6.120, port: 443, type: vless, uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da, tls: true, servername: 20be5387.ferrin.uk, client-fingerprint: firefox, network: xhttp, xhttp-opts: {path: /, mode: auto}, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD 5, server: 165.231.104.218, port: 8443, type: vless, uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb, tls: true, alpn: [h2], flow: xtls-rprx-vision, servername: api-v2.adhara.gripe, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇳🇱 荷兰 | NLD 6, server: ntl.vmagnum.win, port: 8443, type: vless, uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd, tls: true, alpn: [h2], flow: xtls-rprx-vision, servername: api.adhara.gripe, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇳🇬 尼日利亚 | NGA 2, server: 35752dr.es1.hopnode.icu, port: 25330, type: vless, uuid: 53a44f0c-a480-4042-802c-92e796ed77c9, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8, short-id: "d5ecb7f638c7d229" }, servername: 35752dr.es1.hopnode.icu, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD, server: 13.141.36.136, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw, short-id: "7b2b1a14a6e0630d" }, servername: fc82dfx.nl8.h1clayd.click, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /0616f2d729aa, host: fc82dfx.nl8.h1clayd.click, mode: auto}, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD 2, server: 196.242.10.27, port: 443, type: vless, uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb, tls: true, reality-opts: {public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM, short-id: "3c32e1d148f1b29c" }, servername: 8d3887t.nl25.h1clayd.shop, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD 3, server: 201.34.142.108, port: 443, type: vless, uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c, tls: true, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /assets/nlrelay01/, mode: auto}, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD 4, server: 5d0319t.nl7.h1clayd.click, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs, short-id: "361d0dd59c70516f" }, servername: 5d0319t.nl7.h1clayd.click, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD 5, server: 76574ct.nl8.h1clayd.click, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, packet-encoding: xudp, reality-opts: {public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc, short-id: "2ca59bdc5121f921" }, servername: 76574ct.nl8.h1clayd.click, client-fingerprint: safari, network: tcp, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD 6, server: ru-nltw1.wemakecode.ru, port: 443, type: vless, uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d, tls: true, servername: ru-nltw1.wemakecode.ru, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /api/v2/nl-xhttp/, host: ru-nltw1.wemakecode.ru, mode: auto}, udp: true}
   - {name: 🇵🇭 菲律宾 | PHL, server: f01.fzvip1.com, port: 27305, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇵🇱 波兰 | POL, server: fenjournal.novacelestia.live, port: 443, type: vless, uuid: 48289373-b721-437e-88bf-643d4ba37d5f, tls: true, alpn: [h2], servername: fenjournal.novacelestia.live, client-fingerprint: firefox, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: glush.pl.wifi.v1}, udp: true}
+  - {name: 🇵🇱 波兰 | POL, server: ug6luxsp.edgecdn.pro, port: 443, type: vless, uuid: c84c315a-30a1-4080-9db7-9a2bcdaf72b2, tls: true, packet-encoding: xudp, flow: xtls-rprx-vision, reality-opts: {public-key: HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE}, servername: wl3.milas.top, client-fingerprint: chrome, network: tcp, udp: true}
   - {name: 🇷🇺 俄罗斯 | RUS, server: 103.88.243.142, port: 11592, type: hysteria2, password: 41edb44c8e, auth: 41edb44c8e, sni: srv-17e124.21freedom.net, skip-cert-verify: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN, server: hcuvjkl.pmxu.net, port: 6613, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN 2, server: mklds1.pmxu.net, port: 25105, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN 3, server: hcuvjkl.pmxu.net, port: 9619, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN 4, server: hcuvjkl.pmxu.net, port: 9269, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN 5, server: hcuvjkl.pmxu.net, port: 23209, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
-  - {name: 🇹🇼 🇨🇳 台湾 | TWN 6, server: mfjh645drfj1dr6j5.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, sni: px.ads.linkedin.com, skip-cert-verify: true}
-  - {name: 🇺🇸 美国 | USA, server: 94.228.173.144, port: 39673, type: vless, uuid: 27e9398f-9967-45e1-a4ed-c4b2aeb64f68, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc, short-id: "89e0494514ec" }, servername: oracle.com, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇺🇸 美国 | USA 2, server: k7.huangshang.hidns.co, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: k7.huangshang.hidns.co, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: k7.huangshang.hidns.co, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 3, server: u1.iran.kz.ci, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: u1.iran.kz.ci, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: u1.iran.kz.ci, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 4, server: 38.6.222.132, port: 11008, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, protocol: udp, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
-  - {name: 🇺🇸 美国 | USA 5, server: k8.huangshang.hidns.co, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: k8.huangshang.hidns.co, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: k8.huangshang.hidns.co, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 6, server: u8.iran.kz.ci, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: u8.iran.kz.ci, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: u8.iran.kz.ci, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 7, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
-  - {name: 🇺🇸 美国 | USA 8, server: hozix.ge.takrah.xyz, port: 22, type: vless, uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac, tls: false, encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE, network: http, http-opts: {method: GET, path: [/], headers: {Host: [hubspot.com]}}, udp: true}
-  - {name: 🇺🇸 美国 | USA 9, server: u7.iran.kz.ci, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: u7.iran.kz.ci, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: u7.iran.kz.ci, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 10, server: k2.huangshang.hidns.co, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: k2.huangshang.hidns.co, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: k2.huangshang.hidns.co, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 11, server: u3.iran.kz.ci, port: 443, type: vless, uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb, tls: true, alpn: [http/1.1], servername: u3.iran.kz.ci, client-fingerprint: android, network: xhttp, xhttp-opts: {path: /dHDYcThDj41G04x5009, host: u3.iran.kz.ci, mode: auto}, udp: true}
-  - {name: 🇺🇸 美国 | USA 12, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, alpn: [""], skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
-  - {name: 🇺🇸 美国 | USA 13, server: 153.56.230.6, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk, short-id: "bd8f712209a9c283" }, servername: 0592efg.us8.h1clayd.click, client-fingerprint: edge, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 99f2107b03f8}, udp: true}
-  - {name: 🇺🇸 美国 | USA 14, server: f01.fzvip1.com, port: 27240, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
-  - {name: 🇻🇳 越南 | VNM, server: hcuvjkl.pmxu.net, port: 23814, type: mieru, password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf, multiplexing: MULTIPLEXING_LOW, transport: TCP, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP, server: 54.151.210.160, port: 443, type: hysteria2, password: 7e68e32f-8015-4f37-9082-70e8b0b58043, auth: 7e68e32f-8015-4f37-9082-70e8b0b58043, fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2, sni: www.bing.com, skip-cert-verify: true}
+  - {name: 🇸🇬 新加坡 | SGP 2, server: 54.151.210.160, port: 443, type: vless, uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g, short-id: "819a87bf1651bf44" }, servername: fdmanager.aero, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇹🇼 🇨🇳 台湾 | TWN, server: f01.fzvip1.com, port: 27150, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
+  - {name: 🇹🇼 🇨🇳 台湾 | TWN 2, server: er8u54dh.df6h451rh.xin, port: 443, type: anytls, password: 2902c46c8493, udp: true, sni: px.ads.linkedin.com, skip-cert-verify: true}
+  - {name: 🇺🇸 美国 | USA, server: 16.216.65.131, port: 8443, type: hysteria2, password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6, auth: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6, fingerprint: 965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6, sni: video131.dxpros.space, skip-cert-verify: true}
+  - {name: 🇺🇸 美国 | USA 2, server: 137.175.82.41, port: 20022, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, protocol: udp, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: 🇺🇸 美国 | USA 3, server: 38.6.222.132, port: 11008, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, protocol: udp, sni: bing.com, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: 🇺🇸 美国 | USA 4, server: 198.247.70.193, port: 33556, type: tuic, password: alvin9999.com, uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35, sni: quick2.634570.xyz, skip-cert-verify: true, alpn: [h3], disable-sni: false, reduce-rtt: false, request-timeout: 0, udp-relay-mode: native, congestion-controller: bbr}
+  - {name: 🇺🇸 美国 | USA 5, server: guessable-turnpikes.cdn-content.com, port: 443, type: vless, uuid: fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9, tls: true, servername: guessable-turnpikes.cdn-content.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: guessable-turnpikes.cdn-content.com}}, udp: true}
+  - {name: 🇺🇸 美国 | USA 6, server: 40aec678.baiduapk.cn, port: 443, type: vless, uuid: f85fb287-993c-483e-aff8-88121ee60c6c, tls: true, alpn: [h2], flow: xtls-rprx-vision, encryption: mlkem768x25519plus.native.0rtt.100-111-1111.75-0-111.50-0-3333.-XMpE73LfZHVP2Fa_VV980VFCNlm-8Lx8ygpqk9GzEI, servername: 76d3df5b.m3u8.laacsa.pay.cfcndns.pp.ua, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /zones, host: 40aec678.baiduapk.cn, mode: auto}, udp: true}
+  - {name: 🇺🇸 美国 | USA 7, server: hozix.ge.takrah.xyz, port: 22, type: vless, uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac, tls: false, encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE, network: http, http-opts: {method: GET, path: [/], headers: {Host: [hubspot.com]}}, udp: true}
+  - {name: 🇺🇸 美国 | USA 8, server: f01.fzvip1.com, port: 27240, type: trojan, password: 13ad57a3-0db2-417d-9da3-85c6842c2534, sni: www.biliimg.com, skip-cert-verify: true, udp: true}
 proxy-groups:
   - name: ✈️ ‍起飞
     type: select
@@ -98,23 +91,24 @@ proxy-groups:
     tolerance: 100
     proxies:
       - 🇨🇦 加拿大 | CAN
-      - 🇨🇦 加拿大 | CAN 2
       - 🇩🇪 德国 | DEU
       - 🇩🇪 德国 | DEU 2
       - 🇩🇪 德国 | DEU 3
       - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU 6
+      - 🇩🇪 德国 | DEU 7
+      - 🇩🇪 德国 | DEU 8
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
       - 🇪🇪 爱沙尼亚 | EST
-      - 🇪🇪 爱沙尼亚 | EST 2
-      - 🇪🇪 爱沙尼亚 | EST 3
+      - 🇫🇷 法国 | FRA
       - 🇭🇰 香港 | HKG
       - 🇭🇰 香港 | HKG 2
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
-      - 🇮🇷 伊朗 | IRN
+      - 🇮🇩 印尼 | IDN
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA 2
       - 🇮🇹 意大利 | ITA 3
@@ -123,14 +117,15 @@ proxy-groups:
       - 🇮🇹 意大利 | ITA 6
       - 🇮🇹 意大利 | ITA 7
       - 🇮🇹 意大利 | ITA 8
+      - 🇮🇹 意大利 | ITA 9
+      - 🇮🇹 意大利 | ITA 10
       - 🇯🇵 日本 | JPN
-      - 🇯🇵 日本 | JPN 2
       - 🇰🇷 韩国 | KOR
       - 🇰🇷 韩国 | KOR 2
       - 🇰🇷 韩国 | KOR 3
       - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS 2
       - 🇳🇬 尼日利亚 | NGA
+      - 🇳🇬 尼日利亚 | NGA 2
       - 🇳🇱 荷兰 | NLD
       - 🇳🇱 荷兰 | NLD 2
       - 🇳🇱 荷兰 | NLD 3
@@ -140,12 +135,10 @@ proxy-groups:
       - 🇵🇭 菲律宾 | PHL
       - 🇵🇱 波兰 | POL
       - 🇷🇺 俄罗斯 | RUS
+      - 🇸🇬 新加坡 | SGP
+      - 🇸🇬 新加坡 | SGP 2
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
       - 🇺🇸 美国 | USA
       - 🇺🇸 美国 | USA 2
       - 🇺🇸 美国 | USA 3
@@ -154,34 +147,28 @@ proxy-groups:
       - 🇺🇸 美国 | USA 6
       - 🇺🇸 美国 | USA 7
       - 🇺🇸 美国 | USA 8
-      - 🇺🇸 美国 | USA 9
-      - 🇺🇸 美国 | USA 10
-      - 🇺🇸 美国 | USA 11
-      - 🇺🇸 美国 | USA 12
-      - 🇺🇸 美国 | USA 13
-      - 🇺🇸 美国 | USA 14
-      - 🇻🇳 越南 | VNM
   - name: 👆🏻 ‍指定
     type: select
     proxies:
       - 🇨🇦 加拿大 | CAN
-      - 🇨🇦 加拿大 | CAN 2
       - 🇩🇪 德国 | DEU
       - 🇩🇪 德国 | DEU 2
       - 🇩🇪 德国 | DEU 3
       - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU 6
+      - 🇩🇪 德国 | DEU 7
+      - 🇩🇪 德国 | DEU 8
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
       - 🇪🇪 爱沙尼亚 | EST
-      - 🇪🇪 爱沙尼亚 | EST 2
-      - 🇪🇪 爱沙尼亚 | EST 3
+      - 🇫🇷 法国 | FRA
       - 🇭🇰 香港 | HKG
       - 🇭🇰 香港 | HKG 2
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
-      - 🇮🇷 伊朗 | IRN
+      - 🇮🇩 印尼 | IDN
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA 2
       - 🇮🇹 意大利 | ITA 3
@@ -190,14 +177,15 @@ proxy-groups:
       - 🇮🇹 意大利 | ITA 6
       - 🇮🇹 意大利 | ITA 7
       - 🇮🇹 意大利 | ITA 8
+      - 🇮🇹 意大利 | ITA 9
+      - 🇮🇹 意大利 | ITA 10
       - 🇯🇵 日本 | JPN
-      - 🇯🇵 日本 | JPN 2
       - 🇰🇷 韩国 | KOR
       - 🇰🇷 韩国 | KOR 2
       - 🇰🇷 韩国 | KOR 3
       - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS 2
       - 🇳🇬 尼日利亚 | NGA
+      - 🇳🇬 尼日利亚 | NGA 2
       - 🇳🇱 荷兰 | NLD
       - 🇳🇱 荷兰 | NLD 2
       - 🇳🇱 荷兰 | NLD 3
@@ -207,12 +195,10 @@ proxy-groups:
       - 🇵🇭 菲律宾 | PHL
       - 🇵🇱 波兰 | POL
       - 🇷🇺 俄罗斯 | RUS
+      - 🇸🇬 新加坡 | SGP
+      - 🇸🇬 新加坡 | SGP 2
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
       - 🇺🇸 美国 | USA
       - 🇺🇸 美国 | USA 2
       - 🇺🇸 美国 | USA 3
@@ -221,13 +207,6 @@ proxy-groups:
       - 🇺🇸 美国 | USA 6
       - 🇺🇸 美国 | USA 7
       - 🇺🇸 美国 | USA 8
-      - 🇺🇸 美国 | USA 9
-      - 🇺🇸 美国 | USA 10
-      - 🇺🇸 美国 | USA 11
-      - 🇺🇸 美国 | USA 12
-      - 🇺🇸 美国 | USA 13
-      - 🇺🇸 美国 | USA 14
-      - 🇻🇳 越南 | VNM
   - name: 🛩️ ‍墙内
     type: select
     proxies:
@@ -285,9 +264,6 @@ proxy-groups:
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
   - name: 🇹🇼 ‍台湾
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -296,10 +272,6 @@ proxy-groups:
     proxies:
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
   - name: 🇨🇳 ‍中国
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -311,22 +283,16 @@ proxy-groups:
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
   - name: 🇸🇬 ‍新加坡
     type: url-test
     url: https://i.ytimg.com/generate_204
     interval: 15
     tolerance: 100
     proxies:
-      - DIRECT
+      - 🇸🇬 新加坡 | SGP
+      - 🇸🇬 新加坡 | SGP 2
   - name: 🇯🇵 ‍日本
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -334,7 +300,6 @@ proxy-groups:
     tolerance: 100
     proxies:
       - 🇯🇵 日本 | JPN
-      - 🇯🇵 日本 | JPN 2
   - name: 🇺🇸 ‍美国
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -349,12 +314,6 @@ proxy-groups:
       - 🇺🇸 美国 | USA 6
       - 🇺🇸 美国 | USA 7
       - 🇺🇸 美国 | USA 8
-      - 🇺🇸 美国 | USA 9
-      - 🇺🇸 美国 | USA 10
-      - 🇺🇸 美国 | USA 11
-      - 🇺🇸 美国 | USA 12
-      - 🇺🇸 美国 | USA 13
-      - 🇺🇸 美国 | USA 14
   - name: 🎏 ‍其他
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -362,15 +321,19 @@ proxy-groups:
     tolerance: 100
     proxies:
       - 🇨🇦 加拿大 | CAN
-      - 🇨🇦 加拿大 | CAN 2
       - 🇩🇪 德国 | DEU
       - 🇩🇪 德国 | DEU 2
       - 🇩🇪 德国 | DEU 3
       - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU 6
+      - 🇩🇪 德国 | DEU 7
+      - 🇩🇪 德国 | DEU 8
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
       - 🇪🇪 爱沙尼亚 | EST
-      - 🇪🇪 爱沙尼亚 | EST 2
-      - 🇪🇪 爱沙尼亚 | EST 3
-      - 🇮🇷 伊朗 | IRN
+      - 🇫🇷 法国 | FRA
+      - 🇮🇩 印尼 | IDN
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA 2
       - 🇮🇹 意大利 | ITA 3
@@ -379,12 +342,14 @@ proxy-groups:
       - 🇮🇹 意大利 | ITA 6
       - 🇮🇹 意大利 | ITA 7
       - 🇮🇹 意大利 | ITA 8
+      - 🇮🇹 意大利 | ITA 9
+      - 🇮🇹 意大利 | ITA 10
       - 🇰🇷 韩国 | KOR
       - 🇰🇷 韩国 | KOR 2
       - 🇰🇷 韩国 | KOR 3
       - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS 2
       - 🇳🇬 尼日利亚 | NGA
+      - 🇳🇬 尼日利亚 | NGA 2
       - 🇳🇱 荷兰 | NLD
       - 🇳🇱 荷兰 | NLD 2
       - 🇳🇱 荷兰 | NLD 3
@@ -394,7 +359,6 @@ proxy-groups:
       - 🇵🇭 菲律宾 | PHL
       - 🇵🇱 波兰 | POL
       - 🇷🇺 俄罗斯 | RUS
-      - 🇻🇳 越南 | VNM
   - name: 👆🏻🇭🇰 ‍香港
     type: select
     proxies:
@@ -403,18 +367,11 @@ proxy-groups:
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
   - name: 👆🏻🇹🇼 ‍台湾
     type: select
     proxies:
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
   - name: 👆🏻🇨🇳 ‍中国
     type: select
     proxies:
@@ -423,24 +380,17 @@ proxy-groups:
       - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港 | HKG 4
       - 🇭🇰 香港 | HKG 5
-      - 🇭🇰 香港 | HKG 6
-      - 🇭🇰 香港 | HKG 7
-      - 🇭🇰 香港 | HKG 8
       - 🇹🇼 🇨🇳 台湾 | TWN
       - 🇹🇼 🇨🇳 台湾 | TWN 2
-      - 🇹🇼 🇨🇳 台湾 | TWN 3
-      - 🇹🇼 🇨🇳 台湾 | TWN 4
-      - 🇹🇼 🇨🇳 台湾 | TWN 5
-      - 🇹🇼 🇨🇳 台湾 | TWN 6
   - name: 👆🏻🇸🇬 ‍新加坡
     type: select
     proxies:
-      - DIRECT
+      - 🇸🇬 新加坡 | SGP
+      - 🇸🇬 新加坡 | SGP 2
   - name: 👆🏻🇯🇵 ‍日本
     type: select
     proxies:
       - 🇯🇵 日本 | JPN
-      - 🇯🇵 日本 | JPN 2
   - name: 👆🏻🇺🇸 ‍美国
     type: select
     proxies:
@@ -452,25 +402,23 @@ proxy-groups:
       - 🇺🇸 美国 | USA 6
       - 🇺🇸 美国 | USA 7
       - 🇺🇸 美国 | USA 8
-      - 🇺🇸 美国 | USA 9
-      - 🇺🇸 美国 | USA 10
-      - 🇺🇸 美国 | USA 11
-      - 🇺🇸 美国 | USA 12
-      - 🇺🇸 美国 | USA 13
-      - 🇺🇸 美国 | USA 14
   - name: 👆🏻🎏 ‍其他
     type: select
     proxies:
       - 🇨🇦 加拿大 | CAN
-      - 🇨🇦 加拿大 | CAN 2
       - 🇩🇪 德国 | DEU
       - 🇩🇪 德国 | DEU 2
       - 🇩🇪 德国 | DEU 3
       - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU 6
+      - 🇩🇪 德国 | DEU 7
+      - 🇩🇪 德国 | DEU 8
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
       - 🇪🇪 爱沙尼亚 | EST
-      - 🇪🇪 爱沙尼亚 | EST 2
-      - 🇪🇪 爱沙尼亚 | EST 3
-      - 🇮🇷 伊朗 | IRN
+      - 🇫🇷 法国 | FRA
+      - 🇮🇩 印尼 | IDN
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA 2
       - 🇮🇹 意大利 | ITA 3
@@ -479,12 +427,14 @@ proxy-groups:
       - 🇮🇹 意大利 | ITA 6
       - 🇮🇹 意大利 | ITA 7
       - 🇮🇹 意大利 | ITA 8
+      - 🇮🇹 意大利 | ITA 9
+      - 🇮🇹 意大利 | ITA 10
       - 🇰🇷 韩国 | KOR
       - 🇰🇷 韩国 | KOR 2
       - 🇰🇷 韩国 | KOR 3
       - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS 2
       - 🇳🇬 尼日利亚 | NGA
+      - 🇳🇬 尼日利亚 | NGA 2
       - 🇳🇱 荷兰 | NLD
       - 🇳🇱 荷兰 | NLD 2
       - 🇳🇱 荷兰 | NLD 3
@@ -494,7 +444,6 @@ proxy-groups:
       - 🇵🇭 菲律宾 | PHL
       - 🇵🇱 波兰 | POL
       - 🇷🇺 俄罗斯 | RUS
-      - 🇻🇳 越南 | VNM
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,DIRECT
   - DOMAIN-SUFFIX,ip6-localhost,DIRECT
